@@ -1,0 +1,51 @@
+meu-projeto/
+│
+├── public/
+│   ├── index.html
+│   └── assets/
+│
+├── src/
+│   ├── assets/
+│   │   ├── images/
+│   │   ├── icons/
+│   │   └── styles/
+│   │
+│   ├── components/
+│   │   ├── Button/
+│   │   │   ├── Button.jsx
+│   │   │   └── Button.module.css
+│   │   │
+│   │   └── Header/
+│   │       ├── Header.jsx
+│   │       └── Header.module.css
+│   │
+│   ├── pages/
+│   │   ├── Home/
+│   │   │   ├── Home.jsx
+│   │   │   └── Home.module.css
+│   │   │
+│   │   └── About/
+│   │       ├── About.jsx
+│   │       └── About.module.css
+│   │
+│   ├── services/
+│   │   └── api.js
+│   │
+│   ├── hooks/
+│   │   └── useAuth.js
+│   │
+│   ├── context/
+│   │   └── AuthContext.jsx
+│   │
+│   ├── routes/
+│   │   └── AppRoutes.jsx
+│   │
+│   ├── utils/
+│   │   └── helpers.js
+│   │
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── .gitignore
+├── package.json
+└── README.md

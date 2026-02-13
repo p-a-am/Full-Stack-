@@ -1,0 +1,31 @@
+| Folder / File                 | Purpose / Description                                                           |
+| ----------------------------- | ------------------------------------------------------------------------------- |
+| `public/`                     | Contains static files served directly by the web server.                        |
+| `public/index.html`           | Main HTML file; React mounts the app into `<div id="root">`.                    |
+| `public/assets/`              | Static resources (images, fonts, icons) not processed by the bundler.           |
+| `src/`                        | Source code of the React application (bundled by Webpack/Vite).                 |
+| `src/assets/`                 | Assets used inside React components.                                            |
+| `src/assets/images/`          | Images for the app (logos, illustrations, backgrounds).                         |
+| `src/assets/icons/`           | Icons (SVGs or other formats).                                                  |
+| `src/assets/styles/`          | Global CSS/SASS files (e.g., variables, themes).                                |
+| `src/components/`             | Reusable UI components.                                                         |
+| `src/components/Button/`      | Button component with JSX and scoped CSS.                                       |
+| `src/components/Header/`      | Header component with JSX and scoped CSS.                                       |
+| `src/pages/`                  | Components representing full pages/views.                                       |
+| `src/pages/Home/`             | Home page layout and styles.                                                    |
+| `src/pages/About/`            | About page layout and styles.                                                   |
+| `src/services/`               | Handles communication with APIs/backends.                                       |
+| `src/services/api.js`         | Functions for HTTP requests (GET, POST, etc.).                                  |
+| `src/hooks/`                  | Custom React hooks for reusable stateful logic.                                 |
+| `src/hooks/useAuth.js`        | Authentication logic (login state, token handling).                             |
+| `src/context/`                | Global state management via React Context API.                                  |
+| `src/context/AuthContext.jsx` | Stores and provides authentication state throughout the app.                    |
+| `src/routes/`                 | App routing configuration.                                                      |
+| `src/routes/AppRoutes.jsx`    | Defines which page component renders at each URL path.                          |
+| `src/utils/`                  | Helper functions used across the app.                                           |
+| `src/utils/helpers.js`        | Utility functions like formatters or validators.                                |
+| `src/App.jsx`                 | Root React component; wraps the app, usually contains router/context providers. |
+| `src/main.jsx`                | Entry point of the React app; renders `<App />` into the `root` div.            |
+| `.gitignore`                  | Lists files/folders Git should ignore (e.g., `node_modules`).                   |
+| `package.json`                | Project metadata, dependencies, and scripts.                                    |
+| `README.md`                   | Project documentation.                                                          |

@@ -1,0 +1,23 @@
+:: Create directories
+mkdir backend\src\main\java\com\meuprojeto\config
+mkdir backend\src\main\java\com\meuprojeto\controller
+mkdir backend\src\main\java\com\meuprojeto\service
+mkdir backend\src\main\java\com\meuprojeto\repository
+mkdir backend\src\main\java\com\meuprojeto\entity
+mkdir backend\src\main\java\com\meuprojeto\dto
+mkdir backend\src\main\java\com\meuprojeto\exception
+mkdir backend\src\test
+
+:: Create files
+type nul > backend\src\main\java\com\meuprojeto\config\CorsConfig.java
+type nul > backend\src\main\java\com\meuprojeto\config\SecurityConfig.java
+type nul > backend\src\main\java\com\meuprojeto\controller\AuthController.java
+type nul > backend\src\main\java\com\meuprojeto\controller\UserController.java
+type nul > backend\src\main\java\com\meuprojeto\service\AuthService.java
+type nul > backend\src\main\java\com\meuprojeto\service\UserService.java
+type nul > backend\src\main\java\com\meuprojeto\repository\UserRepository.java
+type nul > backend\src\main\java\com\meuprojeto\entity\User.java
+type nul > backend\src\main\java\com\meuprojeto\dto\LoginRequest.java
+type nul > backend\src\main\java\com\meuprojeto\dto\UserResponse.java
+type nul > backend\src\main\java\com\meuprojeto\exception\GlobalExceptionHandler.java
+type nul > backend\src\main\java\com\meuprojeto\MeuProjetoApplication.java

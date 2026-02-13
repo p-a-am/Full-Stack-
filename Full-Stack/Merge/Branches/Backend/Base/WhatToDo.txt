@@ -1,0 +1,11 @@
+| Layer / Folder               | Responsibility                       |
+| ---------------------------- | ------------------------------------ |
+| `config`                     | App-wide configuration & security    |
+| `controller`                 | Handle HTTP requests/responses       |
+| `service`                    | Business logic                       |
+| `repository`                 | Database access                      |
+| `entity`                     | Database models (JPA entities)       |
+| `dto`                        | Data transfer objects (input/output) |
+| `exception`                  | Custom error handling                |
+| `MeuProjetoApplication.java` | Entry point of the app               |
+| `test`                       | Unit & integration testing           |

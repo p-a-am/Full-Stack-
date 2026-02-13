@@ -1,0 +1,10 @@
+main
+  │
+  └── feature/auth-system
+          ├── feature/login
+          ├── feature/register
+          └── feature/jwt
+                ↓        ↓        ↓
+               merge → merge → merge
+                        ↓
+                      main

@@ -1,0 +1,37 @@
+backend/
+│
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/meuprojeto/
+│   │   │
+│   │   │       ├── config/             # configs (CORS, Security)
+│   │   │       │   ├── CorsConfig.java
+│   │   │       │   └── SecurityConfig.java
+│   │   │
+│   │   │       ├── controller/         # REST Controllers
+│   │   │       │   ├── AuthController.java
+│   │   │       │   └── UserController.java
+│   │   │
+│   │   │       ├── service/            # regras de negócio
+│   │   │       │   ├── AuthService.java
+│   │   │       │   └── UserService.java
+│   │   │
+│   │   │       ├── repository/         # JPA repositories
+│   │   │       │   └── UserRepository.java
+│   │   │
+│   │   │       ├── entity/             # entidades JPA
+│   │   │       │   └── User.java
+│   │   │
+│   │   │       ├── dto/                # objetos de transferência
+│   │   │       │   ├── LoginRequest.java
+│   │   │       │   └── UserResponse.java
+│   │   │
+│   │   │       ├── exception/
+│   │   │       │   └── GlobalExceptionHandler.java
+│   │   │
+│   │   │       └── MeuProjetoApplication.java
+│   │   │
+│   │
+│   └── test/
+│

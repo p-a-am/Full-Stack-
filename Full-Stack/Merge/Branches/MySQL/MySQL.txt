@@ -1,0 +1,4 @@
+mkdir MySQL
+mkdir MySQL\data
+New-Item MySQL\README.md -ItemType File
+

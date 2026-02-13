@@ -1,0 +1,12 @@
+meu-projeto/
+│
+├── frontend/
+│   ├── Dockerfile
+│   └── (React app)
+│
+├── backend/
+│   ├── Dockerfile
+│   └── (Spring Boot app)
+│
+├── docker-compose.yml
+└── .env

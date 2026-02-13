@@ -1,0 +1,13 @@
+mkdir -p meu-projeto/{public/assets,src/{assets/{images,icons,styles},components/{Button,Header},pages/{Home,About},services,hooks,context,routes,utils}} && \
+touch meu-projeto/public/index.html \
+meu-projeto/src/components/Button/{Button.jsx,Button.module.css} \
+meu-projeto/src/components/Header/{Header.jsx,Header.module.css} \
+meu-projeto/src/pages/Home/{Home.jsx,Home.module.css} \
+meu-projeto/src/pages/About/{About.jsx,About.module.css} \
+meu-projeto/src/services/api.js \
+meu-projeto/src/hooks/useAuth.js \
+meu-projeto/src/context/AuthContext.jsx \
+meu-projeto/src/routes/AppRoutes.jsx \
+meu-projeto/src/utils/helpers.js \
+meu-projeto/src/{App.jsx,main.jsx} \
+meu-projeto/{.gitignore,package.json,README.md}

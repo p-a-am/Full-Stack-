@@ -1,0 +1,3 @@
+mkdir Redis
+mkdir Redis\data
+New-Item Redis\README.md -ItemType File
